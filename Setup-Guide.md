@@ -13,7 +13,7 @@ Write the following url [http://yarel.di.unito.it/plugin/](http://yarel.di.unito
 ![enter image description here](http://yarel.di.unito.it/images/second.PNG)
 
 ## Step 3
-Just select *Yarel* plugin.
+Just select *Yarel* plugin then press _Next_.
 ![](http://yarel.di.unito.it/images/third.PNG)
 
 ## Step 4
