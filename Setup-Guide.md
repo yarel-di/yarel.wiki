@@ -2,7 +2,7 @@
 
 (**Under construction**)
 
-In order to write**YAREL** programs download and set up the Eclipse plugin as explained.
+In order to write **YAREL** programs download and set up the Eclipse plugin as explained.
 
 ## Step 1
 Start Eclipse. Select `Help -> Install New Software`.
