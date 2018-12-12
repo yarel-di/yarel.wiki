@@ -1,26 +1,27 @@
 # Setup Guide
 
-In order to write**YAREL** programs you need to download the Eclipse plugin.
-In this guide we are going to explain the setup process step by step.
+(**Under construction**)
+
+In order to write**YAREL** programs download and set up the Eclipse plugin as explained.
 
 ## Step 1
-Start Eclipse then select `Help -> Install New Sowtware `.
+Start Eclipse. Select `Help -> Install New Software`.
 
 ![enter image description here](http://yarel.di.unito.it/images/first.png)
 
 ## Step 2
-Write the following url [http://yarel.di.unito.it/plugin/](http://yarel.di.unito.it/plugin/) in *Work with* then select *Yarel* plugin.
+Type [http://yarel.di.unito.it/plugin/](http://yarel.di.unito.it/plugin/) into *Work with* and select *Yarel* plugin.
 ![enter image description here](http://yarel.di.unito.it/images/second.PNG)
 
 ## Step 3
-Just select *Yarel* plugin then press _Next_.
+Select *Yarel* plugin. Press _Next_.
 ![](http://yarel.di.unito.it/images/third.PNG)
 
 ## Step 4
-Review the license then press *Finish*.
+Review the license. Press *Finish*.
 ![](http://yarel.di.unito.it/images/fourth.PNG)
 
 ## Create a new Project
-At this point there is no project template for a Yarel project. In order to develop a Yarel program just create a new Java Project from Eclipse.
+The first time no project template exists for a Yarel project. In order to develop a Yarel program just create a new Java Project from Eclipse.
 
-When the project has been created right click on the source folder and select `New -> File`, type any name with **.rl** extension. Eclipse will prompt you to choose if you want to change to an Xtext perspective. Click Yes.
+Once created the project right-click on the source folder and select `New -> File`. Type any name extension **.rl**. Eclipse asks to change to an Xtext perspective or not. Just accept.
