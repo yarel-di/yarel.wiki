@@ -1,4 +1,4 @@
-# Setup Guide (Under construction)
+# Setup Guide (work in progress)
 
 In order to write **YAREL** programs download and set up the Eclipse plugin as explained.
 
