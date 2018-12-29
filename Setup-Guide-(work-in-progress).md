@@ -22,4 +22,4 @@ Review the license. Press *Finish*.
 ## Create a new Project
 Currently, no project template exists for Yarel. In order to develop a Yarel program just create a new Java Project from Eclipse.
 
-Once created the project right-click on the source folder and select `New -> File`. Type any name extension **.rl**. Eclipse asks to change to an Xtext perspective or not. Just accept.
+Once created the project right-click on the source folder and select `New -> File`. Type any name with extension **.rl**. Eclipse asks to change to an Xtext perspective or not. Just accept.
